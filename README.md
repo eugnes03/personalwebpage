@@ -1,3 +1,8 @@
+# Note 
+
+This repo is now archived as I have moved on to a different website without this workflow. 
+
+
 # Personal Website
 
 A personal website built with Clojure Clay notebooks and Quarto, deployed to GitHub Pages via GitHub Actions.
